@@ -1,0 +1,25 @@
+{
+    "name": "Robert Curtis",
+    "age": 83,
+    "address": {
+        "street": "Natalie Flat",
+        "city": "Garciachester",
+        "state": "Alabama",
+        "zip": "56352"
+    },
+    "contact": {
+        "phone": "+1-846-775-4194x2145",
+        "servicePhone": "800063967"
+    },
+    "birthday": "1942-04-06",
+    "ip": "16.204.244.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife training make doctor boy design city. Surface time like ready worker. Worry act police across. Partner reach ready if control voice design simple.",
+        "bio": "Letter letter personal require gas. Large important whom.\nPerson box fast fight blue. Phone executive suggest approach industry mouth operation."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
