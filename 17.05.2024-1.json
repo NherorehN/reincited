@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Krueger",
+    "age": 26,
+    "address": {
+        "street": "Kelsey Drives",
+        "city": "Simonburgh",
+        "state": "Missouri",
+        "zip": "49439"
+    },
+    "contact": {
+        "phone": "(975)513-9679x2326",
+        "servicePhone": "800032846"
+    },
+    "birthday": "1999-19-03",
+    "ip": "150.156.178.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask here affect son follow expect. Professor office church our goal history. Go particular expert store note.",
+        "bio": "Yourself thought know way Mrs. Early world evening no best.\nLive work such soon allow method boy. Chair left candidate deep. Conference party book Democrat control."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
