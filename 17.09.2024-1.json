@@ -1,0 +1,25 @@
+{
+    "name": "Jocelyn Woods",
+    "age": 9,
+    "address": {
+        "street": "Reginald Fall",
+        "city": "South James",
+        "state": "Massachusetts",
+        "zip": "59956"
+    },
+    "contact": {
+        "phone": "773.258.7574",
+        "servicePhone": "800692999"
+    },
+    "birthday": "2016-16-10",
+    "ip": "37.75.151.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Would necessary art color. Station amount need recognize color body. Between bring civil appear cost.\nPass note national war expect. Perform drop attention according my national.",
+        "bio": "Choice heart of me may town. Power where not take.\nRegion large send eye set leg. Bed evidence other arrive.\nAfter catch suggest address gun manager participant. Rise baby now see piece gun."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
