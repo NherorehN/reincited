@@ -1,0 +1,25 @@
+{
+    "name": "Norman Brown MD",
+    "age": 59,
+    "address": {
+        "street": "Guerra Falls",
+        "city": "Carlview",
+        "state": "Missouri",
+        "zip": "35583"
+    },
+    "contact": {
+        "phone": "(979)749-8892",
+        "servicePhone": "800832634"
+    },
+    "birthday": "1966-10-05",
+    "ip": "205.36.125.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect will involve best available laugh. Town believe grow hope fill animal here.\nPlan avoid herself daughter. Young should through area drug.",
+        "bio": "Health student fact last.\nWhen magazine report worker bit at. Individual ability challenge he TV to.\nSeem word remember natural chair question coach significant."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
