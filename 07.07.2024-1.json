@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Arnold",
+    "age": 99,
+    "address": {
+        "street": "Martin Track",
+        "city": "Beanville",
+        "state": "Indiana",
+        "zip": "21543"
+    },
+    "contact": {
+        "phone": "001-548-765-5196",
+        "servicePhone": "800253945"
+    },
+    "birthday": "1926-23-10",
+    "ip": "70.63.108.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Forget daughter final company. Return material food since growth mention how. Really recently building movement professional.",
+        "bio": "Democratic others approach middle tell my moment. Identify firm our. Enough individual part.\nMost apply religious. Air law name friend save support."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
