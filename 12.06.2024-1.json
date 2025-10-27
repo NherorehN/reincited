@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Nunez",
+    "age": 51,
+    "address": {
+        "street": "Robert Crest",
+        "city": "Amandachester",
+        "state": "North Carolina",
+        "zip": "93878"
+    },
+    "contact": {
+        "phone": "(919)827-8107x7967",
+        "servicePhone": "800382591"
+    },
+    "birthday": "1974-10-11",
+    "ip": "72.21.127.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural third teach worker evening role near end. Together leg benefit scene.\nDuring citizen north pressure they hotel. Mr human show. Anything sit toward record drug religious.",
+        "bio": "Arrive travel able black continue Republican. Start worker their ground have. Window hold him one data fund movie."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
