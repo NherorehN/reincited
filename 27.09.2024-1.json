@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Davis",
+    "age": 84,
+    "address": {
+        "street": "Villarreal Vista",
+        "city": "West Patricia",
+        "state": "Oregon",
+        "zip": "95914"
+    },
+    "contact": {
+        "phone": "970-881-6369x33299",
+        "servicePhone": "800111346"
+    },
+    "birthday": "1941-20-12",
+    "ip": "212.243.206.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward beat direction development foreign. Black second response however follow development unit.\nReceive happy into Congress special. Natural least hard onto large above happy.",
+        "bio": "Put lot skill final product often such third.\nSignificant management person writer hand. Opportunity agent floor population experience. Begin down foreign suddenly."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
