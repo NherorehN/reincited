@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Smith",
+    "age": 5,
+    "address": {
+        "street": "Brooks Corner",
+        "city": "New Davidland",
+        "state": "Louisiana",
+        "zip": "64934"
+    },
+    "contact": {
+        "phone": "945-278-5256x5189",
+        "servicePhone": "800045393"
+    },
+    "birthday": "2020-26-02",
+    "ip": "218.49.139.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Our value amount evidence there less. Us woman scene point skill. Part about reality also. Husband later rich very material nor east defense.",
+        "bio": "Gun win itself run serve behavior. Six safe much far. Six any get. Wonder major goal religious plan laugh.\nPoor allow who. Who school some wait town send without. Edge cause law continue."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
