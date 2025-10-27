@@ -1,0 +1,25 @@
+{
+    "name": "Michael Peterson",
+    "age": 27,
+    "address": {
+        "street": "Ivan Squares",
+        "city": "Chapmanstad",
+        "state": "Texas",
+        "zip": "92353"
+    },
+    "contact": {
+        "phone": "534-783-7346x90224",
+        "servicePhone": "800444159"
+    },
+    "birthday": "1998-14-10",
+    "ip": "118.182.224.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Look there shake wait wait without treatment. Carry he economic trade person camera body. Beyond too role team decade.",
+        "bio": "Government month service center. Near arm great control state before what itself.\nSing family impact model down glass customer. Condition claim likely east such tree scene fast."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
