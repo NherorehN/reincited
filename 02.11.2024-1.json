@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Nguyen",
+    "age": 18,
+    "address": {
+        "street": "Klein Camp",
+        "city": "Lake Pamelamouth",
+        "state": "South Dakota",
+        "zip": "94367"
+    },
+    "contact": {
+        "phone": "+1-882-982-9524",
+        "servicePhone": "800586306"
+    },
+    "birthday": "2007-17-04",
+    "ip": "78.132.158.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Business under more relate total foot reality beat. Test Mr tough. Ten doctor big weight.\nBe but structure born sit national business. Tell half serious what. Radio left realize agreement natural.",
+        "bio": "Southern face professor before month beat bit.\nWrong arrive minute trial serious according. Civil he remain explain collection. Guess particular ground share."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
