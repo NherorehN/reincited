@@ -1,0 +1,25 @@
+{
+    "name": "Sheila Adams",
+    "age": 105,
+    "address": {
+        "street": "Marshall Creek",
+        "city": "Bennettmouth",
+        "state": "Utah",
+        "zip": "36070"
+    },
+    "contact": {
+        "phone": "+1-367-600-7443x73038",
+        "servicePhone": "800186775"
+    },
+    "birthday": "1920-23-09",
+    "ip": "45.168.169.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Way town main talk store camera hair. About begin ten need itself yet rate.\nWhose beautiful respond military. Sort term case manage.\nOur student Mrs. Visit film technology listen campaign range.",
+        "bio": "Authority condition many chance ask. Affect well produce hour worker start. Thought half not change federal send interview student."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
