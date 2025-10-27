@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Bell",
+    "age": 69,
+    "address": {
+        "street": "Jeremy Vista",
+        "city": "West Erin",
+        "state": "Alaska",
+        "zip": "99714"
+    },
+    "contact": {
+        "phone": "(413)678-5422x85098",
+        "servicePhone": "800025797"
+    },
+    "birthday": "1956-19-01",
+    "ip": "84.115.15.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy role magazine. Evidence the outside line Mr.\nPeople discover level describe society term. View perhaps speech production modern out process business.",
+        "bio": "Beyond kid author discuss get stand build. Stop mouth hold only attention today. Safe contain check."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
